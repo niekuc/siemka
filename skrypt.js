@@ -1,0 +1,1 @@
+document.querySelectorAll('button')[0].setAttribute('style', 'border: 3x solid blue')
